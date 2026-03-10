@@ -1,2 +1,3 @@
-# tikawe-test
-Tikawe GitHub-projektin testi
+# Testiprojekti
+
+Tämä on esimerkki repositorion luomisesta.
